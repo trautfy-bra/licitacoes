@@ -50,7 +50,8 @@ ou instável a partir de 02/12.
 - Próximo passo seguro: coleta manual e diagnóstico (item 1). Se o PNCP continuar instável, a pergunta é se você topa
   um PR de código (sem mexer em workflow) para a coleta salvar o progresso por UF/modalidade e não perder tudo
   quando uma página falha.
-- O relatório W49 foi gerado aqui, mas **não** entrou no PR, para não conflitar com o arquivo que o bot grava na `main`.
+- O relatório W49 (gerado aqui às 11:36 UTC) entrou neste PR para não se perder como o W48. Se o bot gravar a própria
+  versão na `main` antes do merge, fique com a do bot.
 
 ## O que ficou em rascunho / PR
 
